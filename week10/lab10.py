@@ -14,3 +14,13 @@ print(inventory[len(inventory) // 2])
 print(inventory[:3])
 print(inventory[-2:])
 print(inventory[::2])
+# Exercise 4 - Modify
+
+inventory.append("envelope")
+print(inventory)
+
+inventory.remove("tape")
+print(inventory)
+
+inventory.sort()
+print(inventory)
